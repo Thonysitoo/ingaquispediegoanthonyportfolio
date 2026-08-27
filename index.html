@@ -1,0 +1,886 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  
+  <!-- SEO & Social Meta Tags -->
+  <title>Diego Anthony Inga Quispe | Desarrollador Full Stack, Móvil & AI-Native</title>
+  <meta name="description" content="Portafolio profesional de Diego Anthony Inga Quispe — Desarrollador Full Stack, Móvil y AI-Native. Especializado en Laravel 12, Flutter (BLoC), integración de LLMs con Function Calling y facturación electrónica SUNAT." />
+  <meta name="keywords" content="Diego Inga, Full Stack Developer, Flutter, Laravel 12, AI-Native, Huancayo, Peru, NubeFact, BLoC, Gemini API, Portafolio" />
+  <meta name="author" content="Diego Anthony Inga Quispe" />
+  
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Diego Anthony Inga Quispe — Software Developer & AI-Native Engineer" />
+  <meta property="og:description" content="Ecosistemas Web & Móviles escalables, arquitecturas limpias y desarrollo acelerado con Inteligencia Artificial." />
+  <meta property="og:image" content="./images/homepage.png" />
+
+  <!-- Favicon -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>" />
+
+  <!-- Google Fonts: Inter & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Iconify Icon Engine -->
+  <script src="https://code.iconify.design/3/3.1.1/iconify.min.js"></script>
+
+  <!-- Modular CSS Architecture -->
+  <link rel="stylesheet" href="./css/variables.css" />
+  <link rel="stylesheet" href="./css/base.css" />
+  <link rel="stylesheet" href="./css/components.css" />
+  <link rel="stylesheet" href="./css/layout.css" />
+  <link rel="stylesheet" href="./css/animations.css" />
+</head>
+<body>
+
+  <!-- Top Scroll Progress Indicator -->
+  <div class="scroll-progress" id="scrollProgressBar"></div>
+
+  <!-- Header & Navigation -->
+  <header>
+    <nav class="navbar" id="navbar">
+      <div class="container nav-container">
+        <a href="#hero" class="nav-brand">
+          <span class="brand-dot"></span>
+          <span>Diego Anthony</span>
+          <span class="brand-tag">AI-Native</span>
+        </a>
+
+        <ul class="nav-menu">
+          <li><a href="#hero" class="nav-link active">Inicio</a></li>
+          <li><a href="#about" class="nav-link">Sobre mí</a></li>
+          <li><a href="#skills" class="nav-link">Habilidades</a></li>
+          <li><a href="#projects" class="nav-link">Proyectos</a></li>
+          <li><a href="#timeline" class="nav-link">Trayectoria</a></li>
+          <li><a href="#contact" class="nav-link">Contacto</a></li>
+        </ul>
+
+        <div class="nav-actions">
+          <!-- Theme Toggle Switch -->
+          <button class="theme-toggle-btn" id="themeToggleBtn" aria-label="Cambiar tema claro/oscuro" title="Cambiar tema">
+            <span class="iconify icon-moon" data-icon="lucide:moon"></span>
+            <span class="iconify icon-sun" data-icon="lucide:sun"></span>
+          </button>
+
+          <a href="#contact" class="btn btn-primary btn-sm" style="display:inline-flex;">
+            <span>Contratar</span>
+            <span class="iconify" data-icon="lucide:arrow-up-right"></span>
+          </a>
+
+          <!-- Mobile Hamburger -->
+          <button class="hamburger-btn" id="hamburgerBtn" aria-label="Menú móvil">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Mobile Drawer Menu -->
+  <div class="mobile-drawer" id="mobileDrawer">
+    <a href="#hero" class="mobile-link">Inicio</a>
+    <a href="#about" class="mobile-link">Sobre mí</a>
+    <a href="#skills" class="mobile-link">Habilidades</a>
+    <a href="#projects" class="mobile-link">Proyectos</a>
+    <a href="#timeline" class="mobile-link">Trayectoria</a>
+    <a href="#contact" class="mobile-link">Contacto</a>
+    <div style="margin-top:1rem; display:flex; gap:1rem;">
+      <a href="https://wa.me/51944229830" target="_blank" class="btn btn-primary">
+        <span class="iconify" data-icon="lucide:message-circle"></span> WhatsApp
+      </a>
+    </div>
+  </div>
+
+  <main>
+    <!-- ==========================================================================
+         HERO SECTION: Presentación de Alto Impacto con AI Terminal Integrada
+         ========================================================================== -->
+    <section class="hero-section" id="hero">
+      <div class="hero-background">
+        <div class="hero-orb hero-orb-1"></div>
+        <div class="hero-orb hero-orb-2"></div>
+        <div class="hero-orb hero-orb-3"></div>
+        <div class="hero-grid-pattern"></div>
+        <canvas class="hero-particles-canvas" id="heroCanvas"></canvas>
+      </div>
+
+      <div class="container">
+        <div class="hero-grid-layout">
+          <!-- Hero Text & CTA -->
+          <div class="hero-intro-column">
+            <div class="hero-badge-wrap">
+              <span class="badge badge-ai">
+                <span class="badge-dot badge-pulse"></span>
+                AI-Native Software Engineer
+              </span>
+              <span class="badge badge-emerald">
+                <span class="badge-dot"></span>
+                Disponible para Proyectos & Prácticas
+              </span>
+            </div>
+
+            <h1 class="hero-title">
+              Arquitecturas <span class="gradient-text">Full Stack</span> & Soluciones Móviles <span class="gradient-ai-text">con IA</span>
+            </h1>
+
+            <p class="hero-subtitle">
+              Hola, soy <strong style="color:var(--text-primary);">Diego Anthony Inga Quispe</strong>. Desarrollo ecosistemas empresariales de alto rendimiento conectando 
+              <strong>Laravel 12</strong>, <strong>Flutter</strong>, servicios transaccionales <strong>SUNAT</strong> y modelos de lenguaje (LLMs).
+              <br />
+              <span class="hero-typed-wrapper">Especialidad: <span id="typedText"></span><span class="typed-cursor">|</span></span>
+            </p>
+
+            <div class="hero-actions">
+              <a href="#projects" class="btn btn-gradient">
+                <span class="iconify" data-icon="lucide:folder-code"></span>
+                <span>Explorar Proyectos</span>
+              </a>
+              <a href="#contact" class="btn btn-secondary">
+                <span class="iconify" data-icon="lucide:mail"></span>
+                <span>Hablemos</span>
+              </a>
+            </div>
+
+            <!-- Animated Stats Grid -->
+            <div class="hero-stats-grid">
+              <div class="hero-stat-card">
+                <div class="hero-stat-num" data-target="4" data-suffix="+">0</div>
+                <div class="hero-stat-label">Proyectos Clave</div>
+              </div>
+              <div class="hero-stat-card">
+                <div class="hero-stat-num" data-target="6" data-suffix="to">0</div>
+                <div class="hero-stat-label">Ciclo Actual</div>
+              </div>
+              <div class="hero-stat-card">
+                <div class="hero-stat-num" data-target="15" data-suffix="+">0</div>
+                <div class="hero-stat-label">Tecnologías</div>
+              </div>
+              <div class="hero-stat-card">
+                <div class="hero-stat-num" data-target="4" data-suffix="">0</div>
+                <div class="hero-stat-label">Certificados</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Hero Terminal Showcase (AI Interactive CLI) -->
+          <div class="hero-terminal-column">
+            <div class="terminal-card">
+              <div class="terminal-header">
+                <div class="terminal-dots">
+                  <span class="terminal-dot dot-red"></span>
+                  <span class="terminal-dot dot-yellow"></span>
+                  <span class="terminal-dot dot-green"></span>
+                </div>
+                <span class="terminal-title">
+                  <span class="iconify" data-icon="lucide:terminal"></span>
+                  diego-agent-cli v2.4 (AI-Native)
+                </span>
+                <span style="font-size:0.7rem; color:var(--emerald);">● Online</span>
+              </div>
+
+              <div class="terminal-body" id="terminalBody">
+                <div class="terminal-line">
+                  <span class="terminal-prompt">diego@ai-agent:~$</span> <span class="terminal-cmd">welcome --interactive</span>
+                </div>
+                <div class="terminal-output">
+                  👋 ¡Bienvenido al entorno interactivo! Ejecuta comandos o haz clic en las sugerencias rápidas inferiores para explorar mi experiencia y arquitectura.
+                </div>
+                <div class="terminal-line">
+                  <span class="terminal-prompt">diego@ai-agent:~$</span> <span class="terminal-cmd">whoami</span>
+                </div>
+                <div class="terminal-output">
+                  <strong>Diego Anthony Inga Quispe</strong> | Full Stack & Móvil Developer.<br />
+                  Enfocado en desarrollo acelerado por IA, APIs RESTful y aplicaciones móviles BLoC.
+                </div>
+              </div>
+
+              <!-- Quick Command Chips -->
+              <div class="terminal-chips">
+                <button class="terminal-chip" data-cmd="help">help</button>
+                <button class="terminal-chip" data-cmd="projects">projects</button>
+                <button class="terminal-chip" data-cmd="stack">stack</button>
+                <button class="terminal-chip" data-cmd="ai-demo">ai-demo ✨</button>
+                <button class="terminal-chip" data-cmd="sunat">sunat 🧾</button>
+                <button class="terminal-chip" data-cmd="contact">contact</button>
+                <button class="terminal-chip" data-cmd="clear">clear</button>
+              </div>
+
+              <div class="terminal-input-row" style="padding: 0 1.25rem 0.85rem;">
+                <span class="terminal-prompt">diego@ai-agent:~$</span>
+                <input type="text" id="terminalInput" class="terminal-input" placeholder="Escribe un comando (ej: ai-demo) y presiona Enter..." autocomplete="off" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         ABOUT SECTION
+         ========================================================================== -->
+    <section class="about-section" id="about">
+      <div class="container">
+        <div class="about-grid">
+          <!-- Visual Profile Frame -->
+          <div class="about-visual reveal">
+            <div class="about-avatar-frame shimmer-border">
+              <img 
+                src="./images/perfiluseriqda.png" 
+                alt="Diego Anthony Inga Quispe" 
+                class="about-avatar-img"
+                onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22400%22 height=%22480%22 viewBox=%220 0 400 480%22><rect fill=%22%23111a2e%22 width=%22400%22 height=%22480%22/><text x=%22200%22 y=%22230%22 font-family=%22system-ui%22 font-size=%2280%22 text-anchor=%22middle%22 fill=%22%233b82f6%22>👨💻</text><text x=%22200%22 y=%22280%22 font-family=%22system-ui%22 font-size=%2218%22 font-weight=%22bold%22 text-anchor=%22middle%22 fill=%22%23f8fafc%22>Diego Anthony Inga</text><text x=%22200%22 y=%22310%22 font-family=%22system-ui%22 font-size=%2214%22 text-anchor=%22middle%22 fill=%22%2394a3b8%22>Full Stack &amp; AI-Native</text></svg>'"
+              />
+            </div>
+            <div class="about-float-badge">
+              <div class="about-float-icon">
+                <span class="iconify" data-icon="lucide:graduation-cap"></span>
+              </div>
+              <div>
+                <div class="about-float-title">Instituto Continental</div>
+                <div class="about-float-desc">6to Ciclo · Huancayo</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Description & Pillars -->
+          <div class="about-content reveal delay-200">
+            <div class="section-tag">Perfil Profesional</div>
+            <h2 class="section-title">Ingeniería de Software orientada a la Eficiencia Empresarial</h2>
+            
+            <p class="about-lead">
+              Estudiante de la carrera de <strong>Desarrollo de Sistemas de Información</strong> en el Instituto Continental (Huancayo), especializado en la construcción de ecosistemas web, móviles y backend bajo metodologías <strong>AI-Native</strong>.
+            </p>
+            <p>
+              Cuento con experiencia en el diseño y despliegue de arquitecturas omnicanal para el sector retail integrando <strong>Laravel 12, Flutter, MariaDB</strong> y modelos de lenguaje avanzados. Aplico patrones de arquitectura limpia (BLoC), diseño de APIs RESTful seguras y conexión fluida con servicios de facturación electrónica SUNAT y pasarelas de pago.
+            </p>
+
+            <div class="about-pillars">
+              <div class="pillar-item">
+                <div class="pillar-icon">
+                  <span class="iconify" data-icon="lucide:bot"></span>
+                </div>
+                <div>
+                  <div class="pillar-title">AI-Native Engineering</div>
+                  <div class="pillar-sub">Orquestación de agentes CLI, LLMs con Function Calling y Spec-Driven Dev.</div>
+                </div>
+              </div>
+
+              <div class="pillar-item">
+                <div class="pillar-icon">
+                  <span class="iconify" data-icon="lucide:smartphone"></span>
+                </div>
+                <div>
+                  <div class="pillar-title">Flutter Multiplataforma</div>
+                  <div class="pillar-sub">Arquitectura BLoC, GPS en tiempo real con OpenStreetMap y tiempos < 1.5s.</div>
+                </div>
+              </div>
+
+              <div class="pillar-item">
+                <div class="pillar-icon">
+                  <span class="iconify" data-icon="lucide:server"></span>
+                </div>
+                <div>
+                  <div class="pillar-title">Backend & APIs RESTful</div>
+                  <div class="pillar-sub">Laravel 12, Eloquent ORM, Autenticación por Tokens / RBAC y < 200 ms.</div>
+                </div>
+              </div>
+
+              <div class="pillar-item">
+                <div class="pillar-icon">
+                  <span class="iconify" data-icon="lucide:shield-check"></span>
+                </div>
+                <div>
+                  <div class="pillar-title">Fintech & SUNAT</div>
+                  <div class="pillar-sub">Integración con NubeFact (Boletas/Facturas), MercadoPago e Izipay.</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         SKILLS SECTION: Habilidades Técnicas Categorizadas
+         ========================================================================== -->
+    <section class="skills-section" id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-tag">Tecnologías & Dominio</div>
+          <h2 class="section-title">Habilidades Técnicas</h2>
+          <p class="section-desc">Conjunto de herramientas, lenguajes y arquitecturas que domino para construir software moderno y escalable.</p>
+        </div>
+
+        <div class="skills-categories-grid">
+          <!-- Category 1: AI-Native & Tooling -->
+          <div class="skill-category-card reveal delay-100">
+            <div class="skill-card-header">
+              <div class="skill-card-icon" style="background:rgba(139,92,246,0.15); color:var(--violet);">
+                <span class="iconify" data-icon="lucide:sparkles"></span>
+              </div>
+              <div class="skill-card-title">AI-Native & Entornos</div>
+            </div>
+            <div class="skill-tags-cloud">
+              <span class="tech-pill">Claude Code CLI</span>
+              <span class="tech-pill">Cursor IDE</span>
+              <span class="tech-pill">Gemini API</span>
+              <span class="tech-pill">Function Calling</span>
+              <span class="tech-pill">Groq LLM</span>
+              <span class="tech-pill">Prompt Engineering</span>
+              <span class="tech-pill">Spec-Driven Dev</span>
+              <span class="tech-pill">GitHub Copilot</span>
+            </div>
+          </div>
+
+          <!-- Category 2: Backend & Web -->
+          <div class="skill-category-card reveal delay-200">
+            <div class="skill-card-header">
+              <div class="skill-card-icon">
+                <span class="iconify" data-icon="lucide:layers"></span>
+              </div>
+              <div class="skill-card-title">Backend & Web</div>
+            </div>
+            <div class="skill-tags-cloud">
+              <span class="tech-pill">Laravel 12</span>
+              <span class="tech-pill">PHP 8.2+</span>
+              <span class="tech-pill">APIs RESTful</span>
+              <span class="tech-pill">Eloquent ORM</span>
+              <span class="tech-pill">RBAC Roles</span>
+              <span class="tech-pill">JavaScript (ES6+)</span>
+              <span class="tech-pill">Tailwind CSS 3</span>
+              <span class="tech-pill">Alpine.js</span>
+              <span class="tech-pill">Vite</span>
+            </div>
+          </div>
+
+          <!-- Category 3: Mobile Development -->
+          <div class="skill-category-card reveal delay-300">
+            <div class="skill-card-header">
+              <div class="skill-card-icon" style="background:rgba(6,182,212,0.15); color:var(--cyan);">
+                <span class="iconify" data-icon="lucide:smartphone"></span>
+              </div>
+              <div class="skill-card-title">Desarrollo Móvil</div>
+            </div>
+            <div class="skill-tags-cloud">
+              <span class="tech-pill">Flutter</span>
+              <span class="tech-pill">Dart</span>
+              <span class="tech-pill">BLoC Pattern</span>
+              <span class="tech-pill">GoRouter</span>
+              <span class="tech-pill">Dio HTTP</span>
+              <span class="tech-pill">FlutterMap (GPS)</span>
+              <span class="tech-pill">Consumo de APIs</span>
+              <span class="tech-pill">Secure Storage</span>
+            </div>
+          </div>
+
+          <!-- Category 4: Databases & Cloud Integrations -->
+          <div class="skill-category-card reveal delay-100">
+            <div class="skill-card-header">
+              <div class="skill-card-icon" style="background:rgba(16,185,129,0.15); color:var(--emerald);">
+                <span class="iconify" data-icon="lucide:database"></span>
+              </div>
+              <div class="skill-card-title">Bases de Datos & Cloud</div>
+            </div>
+            <div class="skill-tags-cloud">
+              <span class="tech-pill">MariaDB</span>
+              <span class="tech-pill">MySQL</span>
+              <span class="tech-pill">Firebase FCM</span>
+              <span class="tech-pill">Pusher WebSockets</span>
+              <span class="tech-pill">NubeFact SUNAT</span>
+              <span class="tech-pill">MercadoPago</span>
+              <span class="tech-pill">Izipay API</span>
+              <span class="tech-pill">Modelado E-R</span>
+            </div>
+          </div>
+
+          <!-- Category 5: Networking & Infrastructure -->
+          <div class="skill-category-card reveal delay-200">
+            <div class="skill-card-header">
+              <div class="skill-card-icon" style="background:rgba(245,158,11,0.15); color:var(--amber);">
+                <span class="iconify" data-icon="lucide:network"></span>
+              </div>
+              <div class="skill-card-title">Redes & Infraestructura</div>
+            </div>
+            <div class="skill-tags-cloud">
+              <span class="tech-pill">Cisco Packet Tracer</span>
+              <span class="tech-pill">Segmentación VLAN</span>
+              <span class="tech-pill">VTP Server/Client</span>
+              <span class="tech-pill">ACLs de Seguridad</span>
+              <span class="tech-pill">Servidores DNS / Web</span>
+              <span class="tech-pill">Subnetting VLSM</span>
+            </div>
+          </div>
+
+          <!-- Category 6: Methodologies & Testing -->
+          <div class="skill-category-card reveal delay-300">
+            <div class="skill-card-header">
+              <div class="skill-card-icon" style="background:rgba(244,63,94,0.15); color:var(--rose);">
+                <span class="iconify" data-icon="lucide:check-circle-2"></span>
+              </div>
+              <div class="skill-card-title">Metodologías & Calidad</div>
+            </div>
+            <div class="skill-tags-cloud">
+              <span class="tech-pill">Git / GitHub</span>
+              <span class="tech-pill">Postman API Testing</span>
+              <span class="tech-pill">PHPUnit Tests</span>
+              <span class="tech-pill">Scrum / Agile</span>
+              <span class="tech-pill">Figma UI/UX</span>
+              <span class="tech-pill">CI/CD Básico</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         PROJECTS SHOWCASE SECTION: Portafolio de Ingeniería
+         ========================================================================== -->
+    <section class="projects-section" id="projects">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-tag">Portafolio Destacado</div>
+          <h2 class="section-title">Proyectos de Ingeniería de Software</h2>
+          <p class="section-desc">Sistemas reales desarrollados con altos estándares de arquitectura, automatizaciones y diseño centrado en el usuario.</p>
+        </div>
+
+        <!-- Filter Tabs -->
+        <div class="filter-tabs reveal">
+          <button class="filter-btn active" data-filter="all">Todos</button>
+          <button class="filter-btn" data-filter="web">Web & Backend</button>
+          <button class="filter-btn" data-filter="mobile">Móvil (Flutter)</button>
+          <button class="filter-btn" data-filter="network">Redes Cisco</button>
+        </div>
+
+        <!-- Projects Grid -->
+        <div class="projects-grid">
+          
+          <!-- Project 1: Web App Omnicanal -->
+          <article class="project-card shimmer-border reveal delay-100" data-category="web">
+            <div class="project-media-wrap" onclick="window.openProjectModal('web-aliaga')">
+              <img 
+                src="./images/homepage.png" 
+                alt="Ecosistema Comercial Omnicanal" 
+                class="project-thumb-img" 
+                onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22600%22 height=%22350%22 viewBox=%220 0 600 350%22><rect fill=%22%23111a2e%22 width=%22600%22 height=%22350%22/><text x=%22300%22 y=%22160%22 font-family=%22system-ui%22 font-size=%2226%22 font-weight=%22bold%22 text-anchor=%22middle%22 fill=%22%233b82f6%22>Ecosistema Omnicanal Web</text><text x=%22300%22 y=%22200%22 font-family=%22system-ui%22 font-size=%2216%22 text-anchor=%22middle%22 fill=%22%2394a3b8%22>Laravel 12 + Gemini AI + SUNAT</text></svg>'"
+              />
+              <div class="project-media-overlay"></div>
+              <div class="project-badge-corner">
+                <span class="badge badge-primary">Web App & AI</span>
+              </div>
+              <div class="project-quick-preview">
+                <span class="preview-pill">
+                  <span class="iconify" data-icon="lucide:maximize-2"></span>
+                  Ver Galería Completa
+                </span>
+              </div>
+            </div>
+
+            <div class="project-content">
+              <h3 class="project-title">Ecosistema Comercial Omnicanal & Asistente IA</h3>
+              <p class="project-description">
+                Plataforma integral para Inversiones Aliaga con gestión de ventas, inventario, reportes analíticos y facturación electrónica SUNAT automatizada.
+              </p>
+
+              <ul class="project-highlights-list">
+                <li><span class="iconify" data-icon="lucide:check-circle"></span> Motor IA con Function Calling conectado a 15 herramientas de base de datos.</li>
+                <li><span class="iconify" data-icon="lucide:check-circle"></span> Emisión automática de comprobantes SUNAT vía NubeFact.</li>
+                <li><span class="iconify" data-icon="lucide:check-circle"></span> Pasarelas de pago MercadoPago / Izipay y WebSockets con Pusher.</li>
+              </ul>
+
+              <div class="project-tech-stack">
+                <span class="tech-pill">Laravel 12</span>
+                <span class="tech-pill">PHP 8.2</span>
+                <span class="tech-pill">Gemini API</span>
+                <span class="tech-pill">MariaDB</span>
+                <span class="tech-pill">NubeFact</span>
+                <span class="tech-pill">Tailwind CSS</span>
+              </div>
+
+              <div class="project-actions-row">
+                <a href="https://inversionesaliaga.com/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                  <span class="iconify" data-icon="lucide:external-link"></span> Sitio en Vivo
+                </a>
+                <button class="btn btn-secondary btn-sm" onclick="window.openProjectModal('web-aliaga')">
+                  <span class="iconify" data-icon="lucide:images"></span> Ver Capturas
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: Flutter Mobile App -->
+          <article class="project-card shimmer-border reveal delay-200" data-category="mobile">
+            <div class="project-media-wrap" onclick="window.openProjectModal('mobile-aliaga')">
+              <img 
+                src="./images/homemovil.png" 
+                alt="App Móvil Logística Flutter" 
+                class="project-thumb-img"
+                onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22600%22 height=%22350%22 viewBox=%220 0 600 350%22><rect fill=%22%23111a2e%22 width=%22600%22 height=%22350%22/><text x=%22300%22 y=%22160%22 font-family=%22system-ui%22 font-size=%2226%22 font-weight=%22bold%22 text-anchor=%22middle%22 fill=%22%2306b6d4%22>App Móvil Flutter</text><text x=%22300%22 y=%22200%22 font-family=%22system-ui%22 font-size=%2216%22 text-anchor=%22middle%22 fill=%22%2394a3b8%22>BLoC + GPS Tracking + Firebase</text></svg>'"
+              />
+              <div class="project-media-overlay"></div>
+              <div class="project-badge-corner">
+                <span class="badge badge-ai">Mobile Flutter</span>
+              </div>
+              <div class="project-quick-preview">
+                <span class="preview-pill">
+                  <span class="iconify" data-icon="lucide:maximize-2"></span>
+                  Ver Galería Móvil
+                </span>
+              </div>
+            </div>
+
+            <div class="project-content">
+              <h3 class="project-title">App Móvil de Envíos & Seguimiento GPS</h3>
+              <p class="project-description">
+                Aplicación multiplataforma para repartidores y clientes con seguimiento satelital de pedidos en tiempo real sobre OpenStreetMap y arquitectura BLoC.
+              </p>
+
+              <ul class="project-highlights-list">
+                <li><span class="iconify" data-icon="lucide:check-circle"></span> 98% de estabilidad funcional mediante patrón BLoC y GoRouter.</li>
+                <li><span class="iconify" data-icon="lucide:check-circle"></span> Geolocalización activa y renderizado fluido en FlutterMap.</li>
+                <li><span class="iconify" data-icon="lucide:check-circle"></span> Notificaciones push transaccionales con Firebase FCM.</li>
+              </ul>
+
+              <div class="project-tech-stack">
+                <span class="tech-pill">Flutter</span>
+                <span class="tech-pill">Dart</span>
+                <span class="tech-pill">BLoC</span>
+                <span class="tech-pill">FlutterMap</span>
+                <span class="tech-pill">Dio HTTP</span>
+                <span class="tech-pill">Firebase FCM</span>
+              </div>
+
+              <div class="project-actions-row">
+                <a href="https://github.com/i2415907-design/InversionesAliagaappMovil75-.git" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                  <span class="iconify" data-icon="lucide:github"></span> Repositorio
+                </a>
+                <button class="btn btn-secondary btn-sm" onclick="window.openProjectModal('mobile-aliaga')">
+                  <span class="iconify" data-icon="lucide:images"></span> Ver Pantallas
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3: Cisco Networking -->
+          <article class="project-card shimmer-border reveal delay-300" data-category="network">
+            <div class="project-media-wrap" onclick="window.openProjectModal('cisco-infra')">
+              <img 
+                src="./images/cisco.png" 
+                alt="Infraestructura Cisco VLANs" 
+                class="project-thumb-img"
+                onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22600%22 height=%22350%22 viewBox=%220 0 600 350%22><rect fill=%22%23111a2e%22 width=%22600%22 height=%22350%22/><text x=%22300%22 y=%22160%22 font-family=%22system-ui%22 font-size=%2226%22 font-weight=%22bold%22 text-anchor=%22middle%22 fill=%22%2310b981%22>Infraestructura Cisco</text><text x=%22300%22 y=%22200%22 font-family=%22system-ui%22 font-size=%2216%22 text-anchor=%22middle%22 fill=%22%2394a3b8%22>Segmentación VLANs &amp; Seguridad</text></svg>'"
+              />
+              <div class="project-media-overlay"></div>
+              <div class="project-badge-corner">
+                <span class="badge badge-emerald">Networking & Security</span>
+              </div>
+              <div class="project-quick-preview">
+                <span class="preview-pill">
+                  <span class="iconify" data-icon="lucide:maximize-2"></span>
+                  Ver Topología & Módulos
+                </span>
+              </div>
+            </div>
+
+            <div class="project-content">
+              <h3 class="project-title">Infraestructura Corporativa & Segmentación VLAN</h3>
+              <p class="project-description">
+                Diseño de red corporativa con segmentación departamental, balanceo de carga, servidores web dedicados y políticas de acceso perimetral.
+              </p>
+
+              <ul class="project-highlights-list">
+                <li><span class="iconify" data-icon="lucide:check-circle"></span> Segmentación en 3 VLANs independientes con switch en modo VTP.</li>
+                <li><span class="iconify" data-icon="lucide:check-circle"></span> Servidores DNS, Web y Correo corporativo configurados.</li>
+                <li><span class="iconify" data-icon="lucide:check-circle"></span> Control de acceso restrictivo y ruteo serial redundante.</li>
+              </ul>
+
+              <div class="project-tech-stack">
+                <span class="tech-pill">Cisco Packet Tracer</span>
+                <span class="tech-pill">VLAN 802.1Q</span>
+                <span class="tech-pill">VTP Protocol</span>
+                <span class="tech-pill">DNS Server</span>
+                <span class="tech-pill">ACL Security</span>
+              </div>
+
+              <div class="project-actions-row">
+                <button class="btn btn-primary btn-sm" onclick="window.openProjectModal('cisco-infra')">
+                  <span class="iconify" data-icon="lucide:file-text"></span> Ver Documentación Técnica
+                </button>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         EDUCATION & CERTIFICATIONS SECTION
+         ========================================================================== -->
+    <section class="timeline-section" id="timeline">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-tag">Formación & Credenciales</div>
+          <h2 class="section-title">Trayectoria Académica & Certificaciones</h2>
+          <p class="section-desc">Mi formación técnica profesional y las certificaciones internacionales que respaldan mis habilidades.</p>
+        </div>
+
+        <div class="timeline-track">
+          <!-- Timeline Item 1 -->
+          <div class="timeline-item reveal delay-100">
+            <div class="timeline-node"></div>
+            <div class="timeline-card">
+              <div class="timeline-date">2023 — Presente (6to Ciclo)</div>
+              <h3 class="timeline-role">Profesional Técnico en Desarrollo de Sistemas de Información</h3>
+              <div class="timeline-org">
+                <span class="iconify" data-icon="lucide:graduation-cap" style="color:var(--accent);"></span>
+                Instituto Continental — Huancayo, Perú
+              </div>
+              <p class="timeline-desc">
+                Formación especializada en ingeniería de software, arquitectura de sistemas, administración de bases de datos relacionales, desarrollo web/móvil y aseguramiento de la calidad de software.
+              </p>
+            </div>
+          </div>
+
+          <!-- Timeline Item 2 -->
+          <div class="timeline-item reveal delay-200">
+            <div class="timeline-node"></div>
+            <div class="timeline-card">
+              <div class="timeline-date">2025 — 2026</div>
+              <h3 class="timeline-role">Desarrollador Full Stack & Móvil (Consultoría Independiente)</h3>
+              <div class="timeline-org">
+                <span class="iconify" data-icon="lucide:briefcase" style="color:var(--accent);"></span>
+                Inversiones Aliaga — Sector Retail
+              </div>
+              <p class="timeline-desc">
+                Lideró la arquitectura y desarrollo integral del ecosistema comercial (Web, Móvil y Backend API) con Laravel 12, Flutter, pasarelas de pago y facturación SUNAT NubeFact, reduciendo tiempos de procesamiento en 35%.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Certifications Gallery -->
+        <div class="certs-section-wrap reveal" style="margin-top:4.5rem;">
+          <div style="text-align:center; margin-bottom:2rem;">
+            <span class="badge badge-emerald">
+              <span class="badge-dot"></span>
+              Certificaciones Técnicas Obtenidas
+            </span>
+          </div>
+
+          <div class="certs-grid">
+            <!-- Cert 1 -->
+            <div class="cert-card reveal delay-100" onclick="window.openCertificateModal('todocode-bd')">
+              <div class="cert-thumb-wrap">
+                <img src="./images/certificado-bdTodocode.jpg" alt="Base de Datos TodoCode" class="cert-thumb-img" onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22300%22 height=%22200%22 viewBox=%220 0 300 200%22><rect fill=%22%23111a2e%22 width=%22300%22 height=%22200%22/><text x=%22150%22 y=%22105%22 font-family=%22system-ui%22 font-size=%2214%22 font-weight=%22bold%22 text-anchor=%22middle%22 fill=%22%2310b981%22>Bases de Datos Relacionales</text></svg>'" />
+                <div class="cert-zoom-overlay">
+                  <span class="cert-zoom-pill"><span class="iconify" data-icon="lucide:zoom-in"></span> Ampliar</span>
+                </div>
+              </div>
+              <div class="cert-meta">
+                <div class="cert-title">Bases de Datos Relacionales</div>
+                <div class="cert-issuer">TodoCode Academy</div>
+              </div>
+            </div>
+
+            <!-- Cert 2 -->
+            <div class="cert-card reveal delay-200" onclick="window.openCertificateModal('cursa-figma')">
+              <div class="cert-thumb-wrap">
+                <img src="./images/certificado1.jpg" alt="Figma UI/UX Cursa" class="cert-thumb-img" onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22300%22 height=%22200%22 viewBox=%220 0 300 200%22><rect fill=%22%23111a2e%22 width=%22300%22 height=%22200%22/><text x=%22150%22 y=%22105%22 font-family=%22system-ui%22 font-size=%2214%22 font-weight=%22bold%22 text-anchor=%22middle%22 fill=%22%233b82f6%22>Diseño UI/UX con Figma</text></svg>'" />
+                <div class="cert-zoom-overlay">
+                  <span class="cert-zoom-pill"><span class="iconify" data-icon="lucide:zoom-in"></span> Ampliar</span>
+                </div>
+              </div>
+              <div class="cert-meta">
+                <div class="cert-title">Diseño UI/UX con Figma</div>
+                <div class="cert-issuer">Cursa</div>
+              </div>
+            </div>
+
+            <!-- Cert 3 -->
+            <div class="cert-card reveal delay-300" onclick="window.openCertificateModal('devfest-google')">
+              <div class="cert-thumb-wrap">
+                <img src="./images/devfest2024.jpg" alt="DevFest 2024 Google" class="cert-thumb-img" onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22300%22 height=%22200%22 viewBox=%220 0 300 200%22><rect fill=%22%23111a2e%22 width=%22300%22 height=%22200%22/><text x=%22150%22 y=%22105%22 font-family=%22system-ui%22 font-size=%2214%22 font-weight=%22bold%22 text-anchor=%22middle%22 fill=%22%238b5cf6%22>DevFest 2024 (AI &amp; Cloud)</text></svg>'" />
+                <div class="cert-zoom-overlay">
+                  <span class="cert-zoom-pill"><span class="iconify" data-icon="lucide:zoom-in"></span> Ampliar</span>
+                </div>
+              </div>
+              <div class="cert-meta">
+                <div class="cert-title">DevFest 2024 (AI & Cloud)</div>
+                <div class="cert-issuer">Google Developer Groups</div>
+              </div>
+            </div>
+
+            <!-- Cert 4 -->
+            <div class="cert-card reveal delay-400" onclick="window.openCertificateModal('scrum-fundamentals')">
+              <div class="cert-thumb-wrap">
+                <img src="./images/ScrumFundamentals.jpg" alt="Scrum Fundamentals Certified" class="cert-thumb-img" onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22300%22 height=%22200%22 viewBox=%220 0 300 200%22><rect fill=%22%23111a2e%22 width=%22300%22 height=%22200%22/><text x=%22150%22 y=%22105%22 font-family=%22system-ui%22 font-size=%2214%22 font-weight=%22bold%22 text-anchor=%22middle%22 fill=%22%23f59e0b%22>Scrum Fundamentals (SFC)</text></svg>'" />
+                <div class="cert-zoom-overlay">
+                  <span class="cert-zoom-pill"><span class="iconify" data-icon="lucide:zoom-in"></span> Ampliar</span>
+                </div>
+              </div>
+              <div class="cert-meta">
+                <div class="cert-title">Scrum Fundamentals (SFC™)</div>
+                <div class="cert-issuer">SCRUMstudy</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         CONTACT SECTION
+         ========================================================================== -->
+    <section class="contact-section" id="contact">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-tag">Conectemos</div>
+          <h2 class="section-title">¿Listo para Impulsar tu Próximo Proyecto?</h2>
+          <p class="section-desc">Disponible para oportunidades laborales, desarrollo de sistemas a medida y colaboraciones en ingeniería de software.</p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Contact Direct Action Cards -->
+          <div class="contact-cards-stack reveal delay-100">
+            <a href="mailto:pelpepe072@gmail.com" class="contact-action-card">
+              <div class="contact-card-icon icon-bg-email">
+                <span class="iconify" data-icon="lucide:mail"></span>
+              </div>
+              <div class="contact-card-info">
+                <div class="contact-card-label">Correo Electrónico</div>
+                <div class="contact-card-val">pelpepe072@gmail.com</div>
+              </div>
+              <span class="iconify" data-icon="lucide:arrow-up-right" style="color:var(--text-muted); font-size:1.2rem;"></span>
+            </a>
+
+            <a href="https://wa.me/51944229830?text=Hola%20Diego,%20vi%20tu%20portafolio%20y%20me%20gustar%C3%ADa%20conversar." target="_blank" rel="noopener noreferrer" class="contact-action-card">
+              <div class="contact-card-icon icon-bg-whatsapp">
+                <span class="iconify" data-icon="lucide:message-circle"></span>
+              </div>
+              <div class="contact-card-info">
+                <div class="contact-card-label">WhatsApp Directo</div>
+                <div class="contact-card-val">+51 944 229 830</div>
+              </div>
+              <span class="iconify" data-icon="lucide:arrow-up-right" style="color:var(--text-muted); font-size:1.2rem;"></span>
+            </a>
+
+            <a href="https://pe.linkedin.com/in/diego-anthony-inga-quispe-9894b739b" target="_blank" rel="noopener noreferrer" class="contact-action-card">
+              <div class="contact-card-icon icon-bg-linkedin">
+                <span class="iconify" data-icon="lucide:linkedin"></span>
+              </div>
+              <div class="contact-card-info">
+                <div class="contact-card-label">LinkedIn Profesional</div>
+                <div class="contact-card-val">Diego Anthony Inga Quispe</div>
+              </div>
+              <span class="iconify" data-icon="lucide:arrow-up-right" style="color:var(--text-muted); font-size:1.2rem;"></span>
+            </a>
+
+            <a href="https://github.com/i2415907-design" target="_blank" rel="noopener noreferrer" class="contact-action-card">
+              <div class="contact-card-icon icon-bg-github">
+                <span class="iconify" data-icon="lucide:github"></span>
+              </div>
+              <div class="contact-card-info">
+                <div class="contact-card-label">GitHub</div>
+                <div class="contact-card-val">@i2415907-design</div>
+              </div>
+              <span class="iconify" data-icon="lucide:arrow-up-right" style="color:var(--text-muted); font-size:1.2rem;"></span>
+            </a>
+          </div>
+
+          <!-- Socials & Direct Message Helper -->
+          <div class="contact-socials-box reveal delay-200">
+            <h3 style="font-size:1.35rem; margin-bottom:1rem;">Trabajemos Juntos</h3>
+            <p style="color:var(--text-secondary); line-height:1.8; margin-bottom:1.5rem;">
+              Me apasiona transformar problemas complejos en soluciones digitales automatizadas, rápidas y rentables. Si buscas un desarrollador comprometido con la calidad de código y la innovación continua, escríbeme directamente.
+            </p>
+
+            <div style="display:flex; gap:0.75rem; flex-wrap:wrap; margin-bottom:2rem;">
+              <button class="btn btn-secondary btn-sm" id="copyEmailBtn">
+                <span class="iconify" data-icon="lucide:copy"></span> Copiar Email
+              </button>
+              <a href="https://wa.me/51944229830" target="_blank" class="btn btn-primary btn-sm">
+                <span class="iconify" data-icon="lucide:send"></span> Enviar Mensaje
+              </a>
+            </div>
+
+            <div>
+              <div style="font-size:0.75rem; color:var(--text-muted); text-transform:uppercase; font-weight:700; letter-spacing:0.08em; margin-bottom:0.75rem;">
+                Redes y Perfiles
+              </div>
+              <div class="social-links-row">
+                <a href="https://pe.linkedin.com/in/diego-anthony-inga-quispe-9894b739b" target="_blank" rel="noopener noreferrer" class="social-icon-btn icon-bg-linkedin" title="LinkedIn">
+                  <span class="iconify" data-icon="lucide:linkedin"></span>
+                </a>
+                <a href="https://github.com/i2415907-design" target="_blank" rel="noopener noreferrer" class="social-icon-btn icon-bg-github" title="GitHub">
+                  <span class="iconify" data-icon="lucide:github"></span>
+                </a>
+                <a href="https://www.instagram.com/thonnysitoo/" target="_blank" rel="noopener noreferrer" class="social-icon-btn" style="background:linear-gradient(135deg, #f43f5e, #ec4899, #8b5cf6);" title="Instagram">
+                  <span class="iconify" data-icon="lucide:instagram"></span>
+                </a>
+                <a href="https://wa.me/51944229830" target="_blank" rel="noopener noreferrer" class="social-icon-btn icon-bg-whatsapp" title="WhatsApp">
+                  <span class="iconify" data-icon="lucide:message-circle"></span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==========================================================================
+       FOOTER
+       ========================================================================== -->
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <div class="footer-logo">
+        <span style="color:var(--accent)">●</span> Diego Anthony Inga Quispe
+      </div>
+      <div class="footer-copy">
+        &copy; 2026 · Diseñado y Desarrollado con Enfoque AI-Native · Huancayo, Perú.
+      </div>
+      <div class="footer-nav">
+        <a href="#hero">Inicio</a>
+        <a href="#about">Sobre mí</a>
+        <a href="#skills">Habilidades</a>
+        <a href="#projects">Proyectos</a>
+        <a href="#contact">Contacto</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to top floating button -->
+  <button class="back-to-top" id="backToTopBtn" aria-label="Volver arriba" title="Volver al inicio">
+    <span class="iconify" data-icon="lucide:chevron-up"></span>
+  </button>
+
+  <!-- ==========================================================================
+       MODAL ENGINE: Galería, Carrusel & Visor HD
+       ========================================================================== -->
+  <div class="modal-overlay" id="modalOverlay" role="dialog" aria-modal="true">
+    <div class="modal-dialog" id="modalDialog">
+      <div class="modal-head">
+        <div class="modal-title-group">
+          <span class="badge badge-primary" id="modalCategoryBadge">Proyecto</span>
+          <h3 id="modalProjectTitle" style="font-size:1.05rem; font-weight:700;">Detalle</h3>
+        </div>
+        <button class="modal-close-btn" id="modalCloseBtn" aria-label="Cerrar modal">
+          <span class="iconify" data-icon="lucide:x"></span>
+        </button>
+      </div>
+
+      <div class="modal-body-content" id="modalBodyContent">
+        <!-- Rendered dynamically by modal.js -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Entry Script (ES Modules) -->
+  <script type="module" src="./js/main.js"></script>
+</body>
+</html>
